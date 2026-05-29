@@ -1,0 +1,9 @@
+-- Demo seed after creating a test account:
+-- Replace the UUID below with a user id from Supabase Auth > Users.
+--
+-- insert into public.tasks (user_id, title, description, status)
+-- values
+--   ('00000000-0000-0000-0000-000000000000', 'Thiet ke giao dien trang chu', 'Design', 'doing'),
+--   ('00000000-0000-0000-0000-000000000000', 'Xay dung API cho xac thuc', 'Backend', 'doing'),
+--   ('00000000-0000-0000-0000-000000000000', 'Viet tai lieu bao cao', 'Document', 'todo'),
+--   ('00000000-0000-0000-0000-000000000000', 'Test va fix bug', 'Testing', 'done');
