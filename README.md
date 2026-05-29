@@ -142,10 +142,4 @@ sudo certbot --nginx -d example.com -d www.example.com
 4. Bat proxy mau cam sau khi da test domain truy cap duoc.
 5. Trong Supabase Auth URL Configuration, them production URL va redirect URL: `https://example.com/**`.
 
-## Diem de van dap
 
-- Server Components lay data, Server Actions tao/sua/xoa task.
-- Supabase RLS dam bao user chi thao tac du lieu cua minh.
-- Storage bucket `task-images` luu anh minh hoa.
-- Realtime dung channel `postgres_changes` de refresh dashboard.
-- Docker image dung Next standalone de deploy gon tren VPS.
